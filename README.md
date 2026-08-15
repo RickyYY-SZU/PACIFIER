@@ -12,13 +12,10 @@ intervention strategies for graph interventions.
 
 The overall workflow of PACIFIER is illustrated below:
 
-```{=html}
 <p align="center">
-```
-`<img src="assets/pacifier-workflow.png" width="850">`{=html}
-```{=html}
+  <img src="assets/pacifier-workflow.png" width="850">
 </p>
-```
+
 PACIFIER supports Moderate Internal (MI), Moderate Expressed (ME), and
 Node Removal settings.
 

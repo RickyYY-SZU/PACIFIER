@@ -1,17 +1,24 @@
-PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning Framework
+# PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning Framework
 
 Official implementation for the CIKM 2026 paper:
 
-PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning
-Framework
+**PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning
+Framework**
 
 PACIFIER is a unified graph learning framework for opinion
 depolarization under the Friedkin-Johnsen (FJ) opinion dynamics model.
 The repository contains greedy and reinforcement-learning based
 intervention strategies for graph interventions.
 
-The workflow figure is available at:
+The overall workflow of PACIFIER is illustrated below:
 
+```{=html}
+<p align="center">
+```
+`<img src="assets/pacifier-workflow.png" width="850">`{=html}
+```{=html}
+</p>
+```
 PACIFIER supports Moderate Internal (MI), Moderate Expressed (ME), and
 Node Removal settings.
 
@@ -22,59 +29,71 @@ experiment scripts.
 
 ------------------------------------------------------------------------
 
-Installation
+## Installation
 
-Option 1: Conda environment (recommended)
+### Option 1: Conda environment (recommended)
 
-    conda env create -f environment.yml
-    conda activate pacifier
+``` bash
+conda env create -f environment.yml
+conda activate pacifier
+```
 
-Option 2: pip
+### Option 2: pip
 
-    pip install -r requirements.txt
+``` bash
+pip install -r requirements.txt
+```
 
 The inherited FINDER implementation uses Cython extensions. Compile
 inside the target experiment directory if needed:
 
-    cd PACIFIER-RL/synthetic-trained/FINDER-base-synthetic-polar-MI-1-1-1
-    python setup.py build_ext --inplace
+``` bash
+cd PACIFIER-RL/synthetic-trained/FINDER-base-synthetic-polar-MI-1-1-1
+python setup.py build_ext --inplace
+```
 
 ------------------------------------------------------------------------
 
-Dataset Preparation
+## Dataset Preparation
 
-Synthetic Data
+### Synthetic Data
 
 Synthetic polarized graph instances can be generated using:
 
-    python data/gen_test_graph.py
+``` bash
+python data/gen_test_graph.py
+```
 
 Generated graphs should follow the original directory structure, for
 example:
 
-    data/synthetic/random_cost/30-50
-    data/synthetic/random_cost/50-100
+``` text
+data/synthetic/random_cost/30-50
+data/synthetic/random_cost/50-100
+```
 
-Real-world Data
+### Real-world Data
 
 Real-world experiments use Twitter topic graph datasets from the
 original dataset paper:
 
-Garimella et al., Political Discourse on Social Media: Twitter Data
-Collection and Analysis.
+Garimella et al., *Political Discourse on Social Media: Twitter Data
+Collection and Analysis*.
 
 Please download the datasets from the original release source and
 preprocess them according to the original instructions.
 
 After preparation, place the graph files under:
 
-    ../data/real/Cost/
+``` text
+../data/real/Cost/
+```
 
 from the corresponding real experiment directory.
 
 ------------------------------------------------------------------------
 
-Training and Evaluation Workflow
+## Training and Evaluation Workflow
 
 Real-world experiments are evaluation-only and do not train models
 directly.
@@ -92,39 +111,47 @@ The real-data experiments reuse models trained on synthetic graphs.
 
 ------------------------------------------------------------------------
 
-Running Experiments
+## Running Experiments
 
 List experiments:
 
-    python scripts/pacifier_train.py --list
-    python scripts/pacifier_test.py --list
+``` bash
+python scripts/pacifier_train.py --list
+python scripts/pacifier_test.py --list
+```
 
 Train:
 
-    python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment MI
-    python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment ME
-    python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment node_removal
+``` bash
+python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment MI
+python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment ME
+python scripts/pacifier_train.py --pipeline rl --dataset synthetic --experiment node_removal
+```
 
 Evaluate:
 
-    python scripts/pacifier_test.py --pipeline rl --dataset synthetic --experiment MI --method pacifier
+``` bash
+python scripts/pacifier_test.py --pipeline rl --dataset synthetic --experiment MI --method pacifier
+```
 
-Use --dry-run before long experiments to inspect paths.
-
-------------------------------------------------------------------------
-
-Citation
-
-    @inproceedings{pacifier2026,
-     title={PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning Framework},
-     author={Mingkai Liao and Zijun Zhang and Mingyang Zhou},
-     booktitle={Proceedings of the 35th ACM International Conference on Information and Knowledge Management},
-     year={2026}
-    }
+Use `--dry-run` before long experiments to inspect paths.
 
 ------------------------------------------------------------------------
 
-Acknowledgement
+## Citation
+
+``` bibtex
+@inproceedings{pacifier2026,
+ title={PACIFIER: Pacing Opinion Depolarization via a Unified Graph Learning Framework},
+ author={Mingkai Liao and Zijun Zhang and Mingyang Zhou},
+ booktitle={Proceedings of the 35th ACM International Conference on Information and Knowledge Management},
+ year={2026}
+}
+```
+
+------------------------------------------------------------------------
+
+## Acknowledgement
 
 This repository builds on the FINDER graph intervention framework.
 

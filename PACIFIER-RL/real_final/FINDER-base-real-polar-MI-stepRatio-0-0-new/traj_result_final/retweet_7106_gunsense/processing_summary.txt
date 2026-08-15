@@ -1,0 +1,14 @@
+数据集: retweet_7106_gunsense
+处理方法数量: 7
+处理方法: BOMP, ExtremeExpressed, ExtremeNeighbours, PageRank, Random, PACIFIER-Greedy, PACIFIER-RL
+处理时间: 2026-04-04 18:35:10.829936
+
+标准化处理说明:
+1. 所有轨迹的ratio范围被标准化到[0, 1]
+2. 如果最后一点ratio<1，补充(1, 0)点
+3. 如果轨迹超过ratio=1，会截断或插值到ratio=1
+4. 标准化后的文件保存在 traj_result_final/数据集/方法/traj.csv
+
+整合说明:
+A. traj_result/ 中的 PACIFIER/finder 被重命名为 PACIFIER-RL
+B. traj_result_greedy/ 仅提取 PACIFIER/finder，被重命名为 PACIFIER-Greedy

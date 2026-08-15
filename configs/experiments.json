@@ -1,0 +1,118 @@
+{
+  "experiments": {
+    "greedy.synthetic.MI": {
+      "path": "PACIFIER-Greedy/synthetic/GNN-base-synthetic-polar-MI-1-1-1-range",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testSynthetic.py"
+      }
+    },
+    "greedy.synthetic.ME": {
+      "path": "PACIFIER-Greedy/synthetic/GNN-base-synthetic-polar-ME-1-1-1-range",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testSynthetic.py"
+      }
+    },
+    "greedy.synthetic.node_removal": {
+      "path": "PACIFIER-Greedy/synthetic/GNN-base-synthetic-polar-node_removal-1-1-1-range",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "testSynthetic-finder.py"
+      }
+    },
+    "greedy.real.MI": {
+      "path": "PACIFIER-Greedy/real/GNN-base-real-polar-MI-stepRatio-0-0-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py"
+      }
+    },
+    "greedy.real.ME": {
+      "path": "PACIFIER-Greedy/real/GNN-base-real-polar-ME-stepRatio-0-0-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py"
+      }
+    },
+    "greedy.real.node_removal": {
+      "path": "PACIFIER-Greedy/real/GNN-base-real-polar-node_removal-stepRatio-1-1-1-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py"
+      }
+    },
+    "rl.synthetic.MI": {
+      "path": "PACIFIER-RL/synthetic-trained/FINDER-base-synthetic-polar-MI-1-1-1",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "testSynthetic-finder.py",
+        "random": "testSynthetic-random.py",
+        "pagerank": "testSynthetic-PageRank.py",
+        "extreme_neighbours": "testSynthetic-ExtremeNeighbours.py",
+        "extreme_expressed": "testSynthetic-ExtremeExpreesed.py",
+        "bomp": "testSynthetic-BOMP.py"
+      }
+    },
+    "rl.synthetic.ME": {
+      "path": "PACIFIER-RL/synthetic-trained/FINDER-base-synthetic-polar-ME-1-1-1",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "testSynthetic-finder.py",
+        "random": "testSynthetic-random.py",
+        "pagerank": "testSynthetic-PageRank.py",
+        "extreme_neighbours": "testSynthetic-ExtremeNeighbours.py",
+        "extreme_expressed": "testSynthetic-ExtremeExpreesed.py",
+        "bomp": "testSynthetic-BOMP.py"
+      }
+    },
+    "rl.synthetic.node_removal": {
+      "path": "PACIFIER-RL/synthetic-trained/FINDER-base-synthetic-polar-node_removal-1-1-1",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "testSynthetic-finder.py",
+        "random": "testSynthetic-random.py",
+        "pagerank": "testSynthetic-PageRank.py",
+        "extreme_neighbours": "testSynthetic-ExtremeNeighbours.py",
+        "extreme_expressed": "testSynthetic-ExtremeExpreesed.py",
+        "bomp": "testSynthetic-BOMP.py"
+      }
+    },
+    "rl.real.MI": {
+      "path": "PACIFIER-RL/real_final/FINDER-base-real-polar-MI-stepRatio-0-0-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py",
+        "random": "testReal-random.py",
+        "pagerank": "testReal-PageRank.py",
+        "extreme_neighbours": "testReal-ExtremeNeighbours.py",
+        "extreme_expressed": "testReal-ExtremeExpressed.py",
+        "bomp": "testReal-BOMP.py"
+      }
+    },
+    "rl.real.ME": {
+      "path": "PACIFIER-RL/real_final/FINDER-base-real-polar-ME-stepRatio-0-0-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py",
+        "random": "testReal-random.py",
+        "pagerank": "testReal-PageRank.py",
+        "extreme_neighbours": "testReal-ExtremeNeighbours.py",
+        "extreme_expressed": "testReal-ExtremeExpressed.py",
+        "bomp": "testReal-BOMP.py"
+      }
+    },
+    "rl.real.node_removal": {
+      "path": "PACIFIER-RL/real_final/FINDER-base-real-polar-node_removal-stepRatio-1-1-1-new",
+      "train": "train.py",
+      "tests": {
+        "pacifier": "finder-testReal.py",
+        "random": "testReal-random.py",
+        "pagerank": "testReal-PageRank.py",
+        "extreme_neighbours": "testReal-ExtremeNeighbours.py",
+        "extreme_expressed": "testReal-ExtremeExpressed.py",
+        "bomp": "testReal-BOMP.py"
+      }
+    }
+  }
+}

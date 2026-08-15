@@ -1,0 +1,108 @@
+# ==============================
+# Python runtime and build artifacts
+# ==============================
+
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+
+build/
+dist/
+
+# ==============================
+# Cython build products
+# ==============================
+
+*.c
+*.html
+*.cpp
+
+# ==============================
+# IDE and OS files
+# ==============================
+
+.idea/
+.vscode/
+*.iml
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs and local outputs
+# ==============================
+
+*.log
+
+current_results.txt
+summary_report.txt
+
+# ==============================
+# Experiment results
+# ==============================
+
+results/
+result/
+outputs/
+output/
+
+runs/
+logs/
+
+*.csv
+*.xlsx
+*.jsonl
+
+# ==============================
+# Model checkpoints and weights
+# ==============================
+
+# Deep learning checkpoints
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.pb
+*.index
+*.meta
+*.data*
+
+checkpoints/
+checkpoint/
+models/checkpoint/
+
+# Keep small required pretrained models if needed:
+# !models/your_required_model.ckpt
+
+# ==============================
+# Generated figures and reports
+# ==============================
+
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Keep README figures
+!assets/*.png
+!assets/*.jpg
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.tmp
+*.temp
+*.bak
+*~
+
+# ==============================
+# Large archives
+# ==============================
+
+*.zip
+*.tar
+*.tar.gz
+*.7z

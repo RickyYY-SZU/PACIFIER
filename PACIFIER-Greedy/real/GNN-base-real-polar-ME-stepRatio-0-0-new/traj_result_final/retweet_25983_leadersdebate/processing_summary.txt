@@ -1,0 +1,10 @@
+数据集: retweet_25983_leadersdebate
+处理方法数量: 5
+处理方法: ExtremeExpressed, ExtremeNeighbours, PACIFIER, PageRank, Random
+处理时间: 2026-02-21 13:15:04.519476
+
+标准化处理说明:
+1. 所有轨迹的ratio范围被标准化到[0, 1]
+2. 如果最后一点ratio<1，补充(1, 0)点
+3. 如果轨迹超过ratio=1，会截断或插值到ratio=1
+4. 标准化后的文件保存在对应的方法目录下的traj.csv中

@@ -51,23 +51,10 @@ output/
 runs/
 logs/
 
-*.csv
 *.xlsx
 *.jsonl
 
-# ==============================
-# Model checkpoints and weights
-# ==============================
 
-# Deep learning checkpoints
-*.ckpt
-*.pth
-*.pt
-*.h5
-*.pb
-*.index
-*.meta
-*.data*
 
 
 

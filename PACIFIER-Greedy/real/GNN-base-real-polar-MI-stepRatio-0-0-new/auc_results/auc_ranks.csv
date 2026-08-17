@@ -1,0 +1,16 @@
+Dataset,BOMP,Random,PACIFIER,ExtremeNeighbours,ExtremeExpressed,PageRank
+follow_2111_germanwings,1,5,4,3,2,6
+follow_2225_mothersday,1,4,5,2,3,6
+retweet_10674_wcw,1,2,3,5,6,4
+retweet_15292_onedirection,1,5,2,3,4,6
+retweet_155599_mothersday,6,1,2,4,5,3
+retweet_2134_russia_march,1,2,3,4,6,5
+retweet_25983_leadersdebate,6,4,3,1,2,5
+retweet_26407_jurassicworld,6,1,2,4,5,3
+retweet_29763_germanwings,6,1,2,3,4,5
+retweet_40579_nepal,6,1,3,2,4,5
+retweet_4638_nationalkissingday,1,5,2,3,4,6
+retweet_5401_ff,1,2,4,5,6,3
+retweet_7106_gunsense,1,2,3,4,5,6
+retweet_9261_ultralive,1,5,3,4,2,6
+retweet_9304_sxsw,1,2,3,4,6,5

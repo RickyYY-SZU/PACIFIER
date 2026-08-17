@@ -1,0 +1,8 @@
+t,node_id,polar
+0,0.0,0.49614148433531885
+1,0.009999999776482582,0.0021561017680034496
+2,0.019999999552965164,0.0
+# Total traj steps: 2
+# Total removed nodes in sol: 55
+# Solution time (sec): 0.8633544445
+# Total cost: -0.0000004649
